@@ -84,7 +84,7 @@ export default function Home() {
           <div className="lg:col-span-5 flex flex-col">
             <div className="relative h-[520px] lg:h-auto lg:flex-1 lg:min-h-[640px]">
               <Image
-                src="/images/headshot.webp"
+                src="/images/matt-edwards-headshot.webp"
                 alt="Matt Edwards, Miami luxury real estate advisor"
                 fill
                 priority

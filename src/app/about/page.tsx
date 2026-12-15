@@ -38,8 +38,8 @@ export default function AboutPage() {
         <div className="grid grid-cols-1 lg:grid-cols-12">
           <div className="lg:col-span-5 relative h-[480px] lg:h-auto lg:min-h-[640px]">
             <Image
-              src="/images/headshot.webp"
-              alt="Matt Edwards, Miami Beach luxury real estate advisor, standing outdoors in a light gray blazer"
+              src="/images/matt-edwards-headshot.webp"
+              alt="Matt Edwards, Miami Beach luxury real estate advisor, smiling in a navy blazer and white shirt"
               fill
               priority
               sizes="(max-width: 1024px) 100vw, 42vw"

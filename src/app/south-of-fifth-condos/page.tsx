@@ -288,7 +288,7 @@ export default function SouthOfFifthCondosPage() {
             <div className="relative order-2 lg:order-1">
               <div className="relative h-[460px] lg:h-[560px]">
                 <Image
-                  src="/images/headshot.webp"
+                  src="/images/matt-edwards-headshot.webp"
                   alt="Matt Edwards, South of Fifth real estate specialist"
                   fill
                   className="object-cover object-top"
