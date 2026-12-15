@@ -23,7 +23,7 @@ export async function generateMetadata({ params }: Props) {
   if (!b) return {};
   return pageMetadata({
     title: `${b.name} Condos for Sale | South of Fifth, Miami Beach`,
-    description: `${b.name} condos for sale at ${b.address}. Building details, amenities, policies and current listings with Matt Edwards, ${site.brokerage}.`.slice(0, 160),
+    description: `${b.name} condos for sale at ${b.address}. Building details, amenities, policies and current listings with Matt Edwards${site.brokerage ? `, ${site.brokerage}` : ""}.`.slice(0, 160),
     path: `/buildings/${b.slug}`,
     noindex: !isBuildingPublished(b),
   });

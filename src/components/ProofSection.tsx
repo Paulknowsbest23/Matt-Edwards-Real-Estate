@@ -1,10 +1,9 @@
-import Image from "next/image";
 import { proof, site, yearsInBusiness } from "@/lib/site";
 
 const serif = { fontFamily: "var(--font-heading)" };
 
 /**
- * Reviews, deal highlights, years in business, license number and the Sotheby's network.
+ * Reviews, deal highlights, years in business and license number.
  * Fed from lib/site.ts. Renders nothing until at least one item has real data,
  * so no placeholder proof ever appears on the site.
  */
@@ -74,14 +73,6 @@ export default function ProofSection({ className = "" }: { className?: string })
             ))}
           </ul>
         )}
-
-        <div className="flex flex-col sm:flex-row items-center justify-center gap-5 text-center sm:text-left border-t border-gray-200 pt-10">
-          <Image src="/images/one-sothebys.png" alt="" aria-hidden="true" width={1013} height={223} className="h-9 w-auto" />
-          <p className="text-sm text-[var(--muted)] max-w-xl leading-relaxed">
-            Backed by {site.brokerage} and the worldwide Sotheby&apos;s International Realty network, putting your
-            property in front of qualified buyers in Miami and around the world.
-          </p>
-        </div>
       </div>
     </section>
   );

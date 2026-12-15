@@ -1,6 +1,5 @@
 "use client";
 
-import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useState } from "react";
@@ -58,23 +57,14 @@ export default function Header() {
     >
       <nav className="max-w-[1600px] mx-auto px-5 lg:px-8">
         <div className="flex items-center justify-between h-20">
-          {/* Wordmark + brokerage lockup */}
-          <Link href="/" aria-label="Matt Edwards, ONE Sotheby's International Realty, home" className="flex items-center gap-3 sm:gap-4 lg:gap-5 min-w-0">
+          {/* Wordmark */}
+          <Link href="/" aria-label="Matt Edwards, home" className="flex items-center gap-3 sm:gap-4 lg:gap-5 min-w-0">
             <span
               className="text-white text-[1.35rem] sm:text-[2.1rem] leading-none whitespace-nowrap"
               style={{ fontFamily: "var(--font-heading)", fontWeight: 500 }}
             >
               Matt Edwards
             </span>
-            <span className="block w-px h-8 sm:h-12 bg-white/80" aria-hidden="true" />
-            <Image
-              src="/images/one-sothebys.png"
-              alt={site.brokerage}
-              width={1013}
-              height={223}
-              className="block h-[22px] sm:h-8 lg:h-10 w-auto brightness-0 invert"
-              priority
-            />
           </Link>
 
           {/* Desktop Navigation */}

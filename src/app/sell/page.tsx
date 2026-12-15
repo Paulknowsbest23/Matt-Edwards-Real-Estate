@@ -1,4 +1,3 @@
-import Image from "next/image";
 import LeadForm from "@/components/LeadForm";
 import ProofSection from "@/components/ProofSection";
 import JsonLd from "@/components/JsonLd";
@@ -10,9 +9,9 @@ const serif = { fontFamily: "var(--font-heading)" };
 const darkBg = { background: "linear-gradient(135deg, #0a0a0a 0%, #080f1e 45%, #0c3873 100%)" };
 
 export const metadata = pageMetadata({
-  title: "Sell Your Miami Beach Home or Condo | Matt Edwards, ONE Sotheby's",
+  title: "Sell Your Miami Beach Home or Condo | Matt Edwards",
   description:
-    "Selling in South of Fifth or Miami Beach? Get a complimentary valuation and a marketing plan with professional photo, video and the Sotheby's global network.",
+    "Selling in South of Fifth or Miami Beach? Get a complimentary valuation and a marketing plan with professional photography, video and targeted digital campaigns.",
   path: "/sell",
 });
 
@@ -38,8 +37,8 @@ const steps = [
     body: "Paid social and search campaigns aimed at qualified buyers in Miami, across the U.S. and in key international markets.",
   },
   {
-    title: "Sotheby's Global Network",
-    body: `Exposure through ${site.brokerage} and the worldwide Sotheby's International Realty network, reaching buyers who are relocating or buying a second home.`,
+    title: "Out-of-Town Buyers",
+    body: "Marketing that also reaches buyers who are relocating or looking for a second home, not only those already in Miami.",
   },
   {
     title: "Private Showings & Negotiation",
@@ -65,8 +64,7 @@ export default function SellPage() {
               Sell Your Miami Beach Home with Matt
             </h1>
             <p className="mt-6 text-gray-300 text-lg leading-relaxed max-w-xl">
-              Modern, video-first marketing, a local&apos;s pricing insight and the reach of the Sotheby&apos;s network,
-              built to get your property in front of the right buyers.
+              Modern, video-first marketing and a local&apos;s pricing insight, built to get your property in front of the right buyers.
             </p>
             <ul className="mt-8 space-y-3 text-gray-200">
               {["Complimentary, confidential valuation", "A written marketing plan for your property", "Cinematic video and professional photography"].map(
@@ -110,17 +108,6 @@ export default function SellPage() {
             </li>
           ))}
         </ol>
-      </section>
-
-      {/* ---------- Sotheby's reach ---------- */}
-      <section className="bg-[var(--cream)] py-20">
-        <div className="max-w-4xl mx-auto px-6 text-center">
-          <Image src="/images/one-sothebys.png" alt="ONE Sotheby's International Realty" width={1013} height={223} className="mx-auto h-12 w-auto" />
-          <p className="mt-8 text-lg leading-relaxed text-[var(--muted)]" style={serif}>
-            As an advisor with {site.brokerage}, Matt pairs a hyper-local focus on South of Fifth and Miami Beach with a
-            brand recognized by luxury buyers around the world.
-          </p>
-        </div>
       </section>
 
       <ProofSection />

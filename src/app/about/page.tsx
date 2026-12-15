@@ -11,7 +11,7 @@ const serif = { fontFamily: "var(--font-heading)" };
 export const metadata = pageMetadata({
   title: "About Matt Edwards | Miami Beach Luxury Real Estate Advisor",
   description:
-    "Meet Matt Edwards, a South of Fifth resident and luxury real estate advisor with ONE Sotheby's International Realty in Miami Beach.",
+    "Meet Matt Edwards, a South of Fifth resident and luxury real estate advisor in Miami Beach.",
   path: "/about",
 });
 
@@ -19,7 +19,7 @@ export default function AboutPage() {
   const { about } = site;
   // Only facts that have real values in lib/site.ts are shown (see TODO(Matt) there).
   const facts = [
-    { label: "Brokerage", value: site.brokerage },
+    site.brokerage && { label: "Brokerage", value: site.brokerage },
     { label: "Office", value: `${addressLine1}, ${addressLine2}` },
     about.southOfFifthSince && { label: "South of Fifth Resident Since", value: about.southOfFifthSince },
     about.inBusinessSince && { label: "In Real Estate Since", value: about.inBusinessSince },
@@ -38,8 +38,8 @@ export default function AboutPage() {
         <div className="grid grid-cols-1 lg:grid-cols-12">
           <div className="lg:col-span-5 relative h-[480px] lg:h-auto lg:min-h-[640px]">
             <Image
-              src="/images/headshot.webp"
-              alt="Matt Edwards, Miami Beach luxury real estate advisor, standing outdoors in a light gray blazer"
+              src="/images/matt-edwards-headshot.webp"
+              alt="Matt Edwards, Miami Beach luxury real estate advisor, smiling in a navy blazer and white shirt"
               fill
               priority
               sizes="(max-width: 1024px) 100vw, 42vw"

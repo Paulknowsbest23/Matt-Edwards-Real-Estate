@@ -2,11 +2,10 @@ import { pageMetadata } from "@/lib/metadata";
 import Link from "next/link";
 import ListingCard from "@/components/ListingCard";
 import { getAllListings } from "@/data/listings";
-import { site } from "@/lib/site";
 
 export const metadata = pageMetadata({
   title: "Luxury Listings in Miami Beach | Matt Edwards",
-  description: "Luxury condos and waterfront homes for sale in Miami Beach and South of Fifth, represented by Matt Edwards of ONE Sotheby's International Realty.",
+  description: "Luxury condos and waterfront homes for sale in Miami Beach and South of Fifth, represented by Matt Edwards.",
   path: "/listings",
   noindex: getAllListings().length === 0,
 });
@@ -42,7 +41,7 @@ export default function ListingsPage() {
                 New Listings Coming Soon
               </h2>
               <p className="text-[var(--muted)] text-lg">
-                Matt&apos;s newest properties with {site.brokerage} will be featured here shortly. In the meantime, reach out to hear about current and off-market opportunities.
+                Matt&apos;s newest properties will be featured here shortly. In the meantime, reach out to hear about current and off-market opportunities.
               </p>
             </div>
           ) : (
