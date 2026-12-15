@@ -1,7 +1,7 @@
 import { pageMetadata } from "@/lib/metadata";
-import { site, addressLine1, addressLine2 } from "@/lib/site";
+import { site, addressLine1, addressLine2, phoneHref } from "@/lib/site";
 
-// TODO(Matt): replace this placeholder with a privacy policy reviewed by ONE Sotheby's compliance or an attorney.
+// TODO(Matt): replace this placeholder with a privacy policy reviewed by Matt's brokerage or an attorney.
 export const metadata = pageMetadata({
   title: "Privacy Policy | Matt Edwards",
   description: "How Matt Edwards collects and uses information submitted through this website.",
@@ -28,7 +28,12 @@ export default function PrivacyPolicyPage() {
         </p>
         <p>
           To ask about or update the information we hold about you, contact {site.name} at{" "}
-          <a href={`mailto:${site.email}`} className="underline">{site.email}</a> or {addressLine1}, {addressLine2}.
+          {site.email ? (
+            <a href={`mailto:${site.email}`} className="underline">{site.email}</a>
+          ) : (
+            <a href={phoneHref} className="underline">{site.phone}</a>
+          )}{" "}
+          or {addressLine1}, {addressLine2}.
         </p>
       </div>
     </section>

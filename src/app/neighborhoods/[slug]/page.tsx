@@ -20,7 +20,7 @@ export async function generateMetadata({ params }: Props) {
 
   return pageMetadata({
     title: `${neighborhood.name} Real Estate & Homes for Sale | Matt Edwards`,
-    description: `${neighborhood.name}: ${neighborhood.tagline}. Neighborhood guide, lifestyle and local insight from Matt Edwards, ${site.brokerage}.`.slice(0, 160),
+    description: `${neighborhood.name}: ${neighborhood.tagline}. Neighborhood guide, lifestyle and local insight from Matt Edwards${site.brokerage ? `, ${site.brokerage}` : ""}.`.slice(0, 160),
     path: `/neighborhoods/${neighborhood.slug}`,
     image: neighborhood.heroImage,
   });

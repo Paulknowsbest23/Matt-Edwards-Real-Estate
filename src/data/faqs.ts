@@ -163,7 +163,7 @@ export const faqCategories: FaqCategory[] = [
     faqs: [
       {
         q: "How do I choose a luxury real estate agent in Miami?",
-        a: "Choose an agent who works in your target neighborhood every day, can show you recent sales in the exact buildings or streets you are considering, and can explain how they find off-market opportunities. Ask how they will market a home (photography, video, digital advertising and brokerage network), how quickly they respond, who is on their team of lenders, attorneys and inspectors, and for references from recent clients. Interview two or three agents before you commit. Matt Edwards, a South of Fifth resident with ONE Sotheby's International Realty, is happy to answer these questions for you.",
+        a: "Choose an agent who works in your target neighborhood every day, can show you recent sales in the exact buildings or streets you are considering, and can explain how they find off-market opportunities. Ask how they will market a home (photography, video, digital advertising and brokerage network), how quickly they respond, who is on their team of lenders, attorneys and inspectors, and for references from recent clients. Interview two or three agents before you commit. Matt Edwards, a South of Fifth resident, is happy to answer these questions for you.",
       },
       {
         q: "What areas does Matt Edwards serve?",
@@ -171,7 +171,7 @@ export const faqCategories: FaqCategory[] = [
       },
       {
         q: "Can Matt help me find off-market properties?",
-        a: "Yes. Many of the best luxury homes and condos in Miami trade privately, and Matt regularly hears about opportunities before they reach the public market through his local network and One Sotheby's International Realty.",
+        a: "Yes. Many of the best luxury homes and condos in Miami trade privately, and Matt regularly hears about opportunities before they reach the public market through his local network.",
       },
       {
         q: "How do I get started?",

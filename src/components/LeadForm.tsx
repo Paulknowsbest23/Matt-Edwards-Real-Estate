@@ -73,12 +73,14 @@ export default function LeadForm({
         });
         if (!res.ok) throw new Error(`Lead endpoint returned ${res.status}`);
       } else {
-        // No lead destination configured yet: open a pre-filled email to Matt so the enquiry is not lost.
+        // No lead destination configured yet: open a pre-filled email (or text, if no email is set) to Matt so the enquiry is not lost.
         const body = Object.entries(payload)
           .filter(([k]) => k !== "_subject")
           .map(([k, v]) => `${k}: ${v}`)
           .join("\n");
-        window.location.href = `mailto:${site.email}?subject=${encodeURIComponent(payload._subject)}&body=${encodeURIComponent(body)}`;
+        window.location.href = site.email
+          ? `mailto:${site.email}?subject=${encodeURIComponent(payload._subject)}&body=${encodeURIComponent(body)}`
+          : `sms:${site.smsNumber || site.phoneE164}?&body=${encodeURIComponent(`${payload._subject}\n${body}`)}`;
       }
       trackEvent("generate_lead", { form_name: source, intent: data.intent, budget: data.budget });
       setStatus("sent");

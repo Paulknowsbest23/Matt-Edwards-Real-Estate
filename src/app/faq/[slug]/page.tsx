@@ -84,7 +84,7 @@ export default async function ComparisonPage({ params }: Props) {
           </h1>
           <p className="mt-6 text-gray-300 leading-relaxed">{c.intro}</p>
           <p className="mt-6 text-sm text-gray-400">
-            By {site.name}, {site.brokerage}
+            By {site.name}{site.brokerage ? `, ${site.brokerage}` : ""}
           </p>
         </div>
       </section>

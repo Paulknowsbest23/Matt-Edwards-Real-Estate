@@ -6,7 +6,8 @@ export const site = {
   name: "Matt Edwards",
   tagline: "Miami Beach Luxury Real Estate",
   role: "Luxury Real Estate Advisor",
-  brokerage: "ONE Sotheby's International Realty",
+  /** TODO(Matt): current brokerage name. Empty hides it everywhere. Florida requires it in real estate advertising. */
+  brokerage: "",
   /** Live domain, used for canonical URLs, the sitemap and structured data */
   url: "https://www.mattedwardsrealestate.com",
 
@@ -18,9 +19,10 @@ export const site = {
   smsNumber: "+12148860363",
   /** TODO(Matt): WhatsApp number, digits only with country code (e.g. "13055551234"). Empty hides WhatsApp. */
   whatsapp: "",
-  email: "medwards@onesothebysrealty.com",
+  /** Temporary address. Empty hides email links and lead forms fall back to a pre-filled text. */
+  email: "matt@meformen.com",
   address: {
-    street: "1680 Michigan Avenue, Suite 100",
+    street: "110 Washington Avenue",
     city: "Miami Beach",
     region: "FL",
     postalCode: "33139",
@@ -31,9 +33,10 @@ export const site = {
 
   /** TODO(Matt): full profile URLs. An empty value hides that icon and leaves it out of sameAs. */
   social: {
-    instagram: "",
+    instagram: "https://www.instagram.com/themattedwards/",
+    facebook: "https://www.facebook.com/profile.php?id=61597670967247",
     youtube: "",
-    linkedin: "",
+    linkedin: "https://www.linkedin.com/in/themattedwards/",
   },
 
   // ---------- Homepage hero ----------

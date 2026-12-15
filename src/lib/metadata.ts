@@ -4,7 +4,7 @@ export const defaultOgImage = {
   url: "/images/og-default.jpg",
   width: 1200,
   height: 630,
-  alt: "Matt Edwards, ONE Sotheby's International Realty",
+  alt: "Matt Edwards, Miami Beach Luxury Real Estate",
 };
 
 /**
@@ -35,7 +35,7 @@ export function pageMetadata({
       title,
       description,
       url: path || "/",
-      siteName: "Matt Edwards | ONE Sotheby's International Realty",
+      siteName: "Matt Edwards | Miami Beach Luxury Real Estate",
       locale: "en_US",
       type,
       images,

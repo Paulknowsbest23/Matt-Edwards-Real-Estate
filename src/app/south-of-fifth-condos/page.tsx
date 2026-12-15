@@ -10,7 +10,7 @@ import { site, phoneHref } from "@/lib/site";
 export const metadata = pageMetadata({
   title: "Luxury Condos in South of Fifth, Miami Beach | Matt Edwards",
   description:
-    "Luxury condos in South of Fifth (SoFi), Miami Beach: Continuum, Apogee, Murano Grande, The Setai and more, with SoFi resident Matt Edwards of ONE Sotheby's.",
+    "Luxury condos in South of Fifth (SoFi), Miami Beach: Continuum, Apogee, Murano Grande, The Setai and more, with SoFi resident Matt Edwards.",
   path: "/south-of-fifth-condos",
 });
 

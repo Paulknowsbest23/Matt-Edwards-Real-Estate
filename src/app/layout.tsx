@@ -15,7 +15,7 @@ export const metadata: Metadata = {
   ...pageMetadata({
     title: "Miami Beach & South of Fifth Luxury Real Estate | Matt Edwards",
     description:
-      "South of Fifth resident and Miami Beach luxury real estate agent with ONE Sotheby's International Realty. Buy or sell oceanfront condos and waterfront homes.",
+      "South of Fifth resident and Miami Beach luxury real estate agent. Buy or sell oceanfront condos and waterfront homes.",
     path: "/",
   }),
   applicationName: "Matt Edwards Real Estate",

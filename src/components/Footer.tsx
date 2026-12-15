@@ -53,11 +53,13 @@ export default function Footer() {
                   <Icon name="phone" className="w-3.5 h-3.5 text-gray-500" /> {site.phone}
                 </a>
               </li>
-              <li>
-                <a href={`mailto:${site.email}`} className="inline-flex items-center gap-3 hover:text-white transition-colors">
-                  <Icon name="email" className="w-3.5 h-3.5 text-gray-500" /> {site.email}
-                </a>
-              </li>
+              {site.email && (
+                <li>
+                  <a href={`mailto:${site.email}`} className="inline-flex items-center gap-3 hover:text-white transition-colors">
+                    <Icon name="email" className="w-3.5 h-3.5 text-gray-500" /> {site.email}
+                  </a>
+                </li>
+              )}
               <li className="pt-2 leading-relaxed">
                 {addressLine1}
                 <br />
@@ -103,21 +105,13 @@ export default function Footer() {
                 </li>
               ))}
             </ul>
-            <Image
-              src="/images/one-sothebys.png"
-              alt=""
-              aria-hidden="true"
-              width={150}
-              height={32}
-              className="h-7 w-auto mt-10 brightness-0 invert opacity-80"
-            />
           </div>
         </div>
 
         {/* Legal */}
         <div className="border-t border-white/10 mt-14 pt-10 text-center">
           <p className="text-gray-500 text-xs leading-relaxed max-w-4xl mx-auto">
-            &copy; {new Date().getFullYear()} {site.name} · {site.brokerage} · {site.license}{site.about.licenseNumber ? ` · FL License ${site.about.licenseNumber}` : ""}. All material presented
+            &copy; {new Date().getFullYear()} {site.name}{site.brokerage ? ` · ${site.brokerage}` : ""} · {site.license}{site.about.licenseNumber ? ` · FL License ${site.about.licenseNumber}` : ""}. All material presented
             herein is intended for informational purposes only. Information is compiled from sources deemed reliable but
             is subject to errors, omissions, changes in price, condition, sale, or withdrawal without notice. All
             measurements and square footages are approximate. Equal Housing Opportunity.

@@ -15,7 +15,7 @@ const serif = { fontFamily: "var(--font-heading)" };
 export const metadata = pageMetadata({
   title: "Miami Beach & South of Fifth Luxury Real Estate | Matt Edwards",
   description:
-    "South of Fifth and Miami Beach luxury real estate with Matt Edwards of ONE Sotheby's International Realty. Buy or sell condos and waterfront homes.",
+    "South of Fifth and Miami Beach luxury real estate with Matt Edwards. Buy or sell condos and waterfront homes.",
   path: "/",
 });
 
@@ -37,22 +37,14 @@ export default function Home() {
         <HeroVideo />
         <div className="absolute inset-0 bg-gradient-to-b from-black/60 via-black/45 to-black/75" />
         <div className="relative z-10 w-full max-w-5xl mx-auto px-6 pt-20 text-center">
-          <Image
-            src="/images/one-sothebys.png"
-            alt=""
-            aria-hidden="true"
-            width={1013}
-            height={223}
-            className="mx-auto h-8 sm:h-10 w-auto brightness-0 invert opacity-90"
-          />
-          <h1 className="mt-7" style={serif}>
+          <h1 style={serif}>
             <span className="block text-5xl sm:text-7xl lg:text-8xl uppercase tracking-[0.06em] leading-none">Matt Edwards</span>
             <span className="mt-4 block text-lg sm:text-2xl lg:text-3xl italic tracking-[0.06em] text-gray-200">
               <span className="sr-only">— </span>Miami Beach Luxury Real Estate Agent
             </span>
           </h1>
           <p className="mt-5 max-w-xl mx-auto text-sm sm:text-base leading-relaxed text-gray-200">
-            A South of Fifth resident with {site.brokerage}, pairing local insight with video-first marketing for buyers
+            A South of Fifth resident pairing local insight with video-first marketing for buyers
             and sellers.
           </p>
           <div className="mt-8 flex flex-col sm:flex-row gap-3 justify-center">
@@ -106,7 +98,7 @@ export default function Home() {
           {/* Copy */}
           <div className="lg:col-span-7 px-6 sm:px-10 lg:px-14 xl:px-20 py-16 lg:py-24 flex flex-col justify-center">
             <p className="text-[0.68rem] tracking-[0.35em] uppercase text-[var(--navy-light)] mb-6">
-              {site.brokerage} · Miami Beach
+              {site.brokerage ? `${site.brokerage} · ` : ""}Miami Beach
             </p>
             <h2 className="text-5xl sm:text-6xl lg:text-7xl uppercase tracking-[0.06em] leading-none" style={serif}>
               Meet Matt
@@ -238,14 +230,16 @@ export default function Home() {
                   <span className="tracking-wider">{site.phone}</span>
                 </a>
               </li>
-              <li>
-                <a href={`mailto:${site.email}`} className="flex items-center gap-4 hover:text-[var(--navy-light)] transition-colors">
-                  <span className="w-11 h-11 shrink-0 border border-white/20 flex items-center justify-center">
-                    <Icon name="email" className="w-4 h-4" />
-                  </span>
-                  <span className="tracking-wider break-all">{site.email}</span>
-                </a>
-              </li>
+              {site.email && (
+                <li>
+                  <a href={`mailto:${site.email}`} className="flex items-center gap-4 hover:text-[var(--navy-light)] transition-colors">
+                    <span className="w-11 h-11 shrink-0 border border-white/20 flex items-center justify-center">
+                      <Icon name="email" className="w-4 h-4" />
+                    </span>
+                    <span className="tracking-wider break-all">{site.email}</span>
+                  </a>
+                </li>
+              )}
               <li className="flex items-center gap-4">
                 <span className="w-11 h-11 shrink-0 border border-white/20 flex items-center justify-center">
                   <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">

@@ -139,13 +139,6 @@ export default async function ListingPage({ params }: Props) {
                   {listing.address}, {listing.neighborhood}
                 </p>
                 <div className="flex items-center gap-2 mt-3">
-                  <Image
-                    src="/images/one-sothebys.png"
-                    alt={site.brokerage}
-                    width={24}
-                    height={24}
-                    className="h-6 w-auto"
-                  />
                   <span className="text-sm text-[var(--muted)]">Listed by {site.name}</span>
                 </div>
               </div>
@@ -248,15 +241,17 @@ export default async function ListingPage({ params }: Props) {
                       </svg>
                       (214) 886-0363
                     </a>
-                    <a
-                      href={`mailto:${site.email}`}
-                      className="flex items-center text-[var(--charcoal)] hover:text-[var(--gold)] transition-colors"
-                    >
-                      <svg className="w-5 h-5 mr-3 text-[var(--gold)]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                        <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
-                      </svg>
-                      {site.email}
-                    </a>
+                    {site.email && (
+                      <a
+                        href={`mailto:${site.email}`}
+                        className="flex items-center text-[var(--charcoal)] hover:text-[var(--gold)] transition-colors"
+                      >
+                        <svg className="w-5 h-5 mr-3 text-[var(--gold)]" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                          <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={1.5} d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                        </svg>
+                        {site.email}
+                      </a>
+                    )}
                   </div>
 
                   <Link href="/#contact" className="btn-primary w-full text-center block">
