@@ -35,7 +35,7 @@ export const site = {
   social: {
     instagram: "https://www.instagram.com/themattedwards/",
     facebook: "https://www.facebook.com/profile.php?id=61597670967247",
-    youtube: "",
+    youtube: "https://www.youtube.com/channel/UCBn-Uc5Mprsv-IYKbN_i-Pw",
     linkedin: "https://www.linkedin.com/in/themattedwards/",
   },
 
